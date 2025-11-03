@@ -2,9 +2,9 @@
 My first repository
 # My favorite movie
 
-##Star Wars
+## Star Wars
 
-###Why I love Star Wars
+### Why I love Star Wars
 1. Good storyline
 2. Characters are good
 3. Lightsaber duels are so good to watch
